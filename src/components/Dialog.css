@@ -1,0 +1,19 @@
+.dialog {
+    width: 100vw;
+    height: 100vh;
+    background: rgba(0, 0, 0, 0.8);
+    top: 0;
+    left: 0;
+    position: absolute;
+    direction: rtl;
+
+    /* .dialog:hover */
+    /* &:hover {} */
+
+    /* .dialog div */
+    div {
+        background: white;
+        width: 50%;
+        margin: auto;
+    }
+}
